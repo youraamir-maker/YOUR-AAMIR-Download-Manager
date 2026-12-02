@@ -1,0 +1,5 @@
+PyQt5==5.15.9
+yt-dlp>=2024.11.18
+requests==2.31.0
+psutil==5.9.8
+pyinstaller==5.13.2
