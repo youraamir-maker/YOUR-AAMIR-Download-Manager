@@ -1,5 +1,5 @@
 PyQt5==5.15.9
 yt-dlp==2024.10.22
-requests==2.31.0
+requests>=2.32.2,<3
 psutil==5.9.8
 pyinstaller==5.13.2
